@@ -1,0 +1,6 @@
+"""Exact file identities for the reviewed 3.2.2 screen build."""
+
+STOCK_SHA256 = "5fc0ae358860991d3ba4ef5822e3e036ca6ded6d691c1ae37e50855c89ff96cd"
+IDLE_SHA256 = "88575be46528bb9bf151ae78c7d506bda5bff94e47be1393b9bac74673a25998"
+WORKING_SHA256 = "f9fba182b9fcaa27f861ba2d90c6e564a185963e42c363630d852c378ce20049"
+IMAGE_SIZE = 1670640
